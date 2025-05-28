@@ -1,0 +1,15 @@
+Number,Name,Group
+1,Pseudobacteroides_cellulosolvens,hydrolitic
+2,Petrimonas_mucosa,hydrolitic
+3,Lentimicrobium_saccharophilum,hydrolitic
+4,Trichococcus_pasteurii,acidogenic
+5,Aliarcobacter_cryaerophilus,acidogenic
+6,Brevefilum_fermentans,acidogenic
+7,Aminipila_butyrica,acidogenic
+8,Thermovirga_lienii,acidogenic
+9,Hydrogenophaga_palleronii,acetogenic
+10,Tepidimonas_charontis,acetogenic
+11,Syntrophobacter_fumaroxidans,acetogenic
+12,Methanobacterium_paludis,hydrogenotroph
+13,Methanothrix_soehngenii,acetoclast
+14,Methylobacter_marinus,methanotroph

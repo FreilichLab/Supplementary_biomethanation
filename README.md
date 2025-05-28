@@ -1,16 +1,17 @@
 <img src="dep_sign.png" width=120, height=120 align="left" /> 
 
-# Supplementary Methanogenesis
+# Supplementary Biomethanation
 
-This repository contians supplementary materials from Yusim et.al 2024 (direcotry):
+This repository contains supplementary material for Yusim et. al, 2025:
 
-- metabolic models (models_sbml)
+- Metabolic models (Models_biomathanation)
 
-- BEVis (BEvis, see BEvis.md for deatils)
+- MatrixVis inputs (MatrixVis_biomathanation_input)
 
-- MatrixVis (MatrixVis, MatrixVis.md for details)
+- Simulation outcomes (Simulation_outcomes_biomethanation)
 
-- associated_files (associated_files, associated_files.md for details)
+- BEvis (BEvis_biometanation, see https://github.com/FreilichLab/Supplementary_methanogenesis/blob/main/BEvis/README.md for more details)
+
 
 ## Contributors
 
@@ -22,8 +23,8 @@ This repository contians supplementary materials from Yusim et.al 2024 (direcotr
 
 ## References
 
-Yusim, J et al. 2024 “Integrated use of electrochemical anaerobic reactors and genomic based modeling for characterizing methanogenic activity in microbial communities exposed to BTEX contamination".
+Yusim, J et al., 2025, "Metabolic stimulation enhances waste-derived biomethanation through genomic driven community engineering"
 
 ## Funding
 
-This work was funded by the Joint NSFC-ISF Research Grant [grant number 3164/19]
+This work was funded by Israel Ministry of Science  & Technology, (grant number 1149)

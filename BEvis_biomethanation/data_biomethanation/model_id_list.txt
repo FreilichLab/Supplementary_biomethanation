@@ -1,0 +1,13 @@
+Aliarcobacter cryaerophilus.csv
+Aminipila butyrica.csv
+Brevefilum fermentans.csv
+Hydrogenophaga palleronii.csv
+Lentimicrobium saccharophilum.csv
+Methanobacterium paludis.csv
+Methanothrix soehngenii.csv
+Methylobacter marinus.csv
+Petrimonas mucosa.csv
+Pseudobacteroides cellulosolvens.csv
+Syntrophobacter fumaroxidans.csv
+Tepidimonas charontis.csv
+Thermovirga lienii.csv

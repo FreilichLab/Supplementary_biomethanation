@@ -1,0 +1,59 @@
+# BEvis configuration 
+#
+
+input_dir: '/data_biomethanation/' # Change to input directory location.
+
+nc: 20 #set number of days from day max
+
+met_size_log_factor: 10000  #10000000
+
+met_size_over_all_factor: 400 #20
+
+# uptake_of_interest:
+# Make a list of important compounds to uptake. Use model compound name format.
+# User input:
+
+day: 137 # selected day (cycle) to explore.
+
+output_dir: './results_biomethanation/' # location of output files.
+
+uptake_of_interest: ['L-Alanine', 'D-Alanine', 'D-Fructose']
+
+secretions_of_interest: ['CO2', 'Methane']
+
+bm_factor: 1E+2 # change according node size requested.
+
+met_factor: 1E+5 #  change according node size requested.
+
+# define edges width, define vertical groups (layers) of bacteria and metabolites, and define color and size of nodes.
+
+# change according edges width requested. Bigger number will cause thinner arrow.
+
+edges_factor_to_devide: 3
+
+# vertical groups (layers)
+
+# Hydrolitics and acidogenics # layer 1
+
+bac_A: ['Pseudobacteroides cellulosolvens',
+        'Petrimonas mucosa',
+        'Lentimicrobium saccharophilum',
+        'Trichococcus pasteurii',
+        'Aliarcobacter cryaerophilus',
+        'Brevefilum fermentans',
+        'Aminipila butyrica',
+        'Thermovirga lienii']
+
+# Acetogenics layer 3
+
+bac_B: ['Hydrogenophaga palleronii',
+        'Tepidimonas charontis',
+        'Syntrophobacter fumaroxidans']
+
+# Methanogens # layer 5
+
+bac_C: ['Methanobacterium paludis', 'Methanothrix soehngenii']
+
+edge_width: 100000
+
+plot_filename: 'L-Alanine_137.pdf'
