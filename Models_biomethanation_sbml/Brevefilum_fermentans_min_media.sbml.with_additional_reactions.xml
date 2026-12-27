@@ -83142,7 +83142,6 @@
 				<listOfProducts>
 					<speciesReference species='cpd00067_c0' stoichiometry='1.0' constant='true'/>
 					<speciesReference species='cpd00005_c0' stoichiometry='1.0' constant='true'/>
-					<speciesReference species='cpd11632_c0' stoichiometry='1.0' constant='true'/>
 					<speciesReference species='cpd08631_c0' stoichiometry='1.0' constant='true'/>
 				</listOfProducts>
 				<fbc:geneProductAssociation>
